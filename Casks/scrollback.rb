@@ -4,21 +4,21 @@ cask "scrollback" do
 
   on_macos do
     on_arm do
-      sha256 "f3414c5db1b840a8a0c43f822ad6f19661d46fcb985e4e7c669c09fdd7629ff5"
+      sha256 "3ec868cd6eaab0c072c310f6b3c11bd086d61197ec22c1fcf659c2fb34b3f779"
       url "https://github.com/j4y-w4lk3r/scrollback/releases/download/v#{version}/scrollback_#{version}_Darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "3bd3d0cc9f7042bfe654f74c4f93744c18c8b5caade08df45fe6afd70195e41e"
+      sha256 "e780c42e3b95eba08f764d25b1a32d5cb1b17edf67245c64be8a1c02fb62c0e7"
       url "https://github.com/j4y-w4lk3r/scrollback/releases/download/v#{version}/scrollback_#{version}_Darwin_x86_64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "42ac037ed09d300c07244c96f9350d41b24af2a346ff3bdb3807aef4992ab30b"
+      sha256 "a08f86fc2af5b45294b5e5fb95b251afc0511d24e62b9cec98a0a17a0cee0f32"
       url "https://github.com/j4y-w4lk3r/scrollback/releases/download/v#{version}/scrollback_#{version}_Linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "df859874b7ae48046b1835412e1b3e23ec97b8b7a219158be4ad95803c74bef4"
+      sha256 "01ccc5cf799b88ac661d35cbfd6a78adb1382c3fada3d67da17a338d3c7d4db4"
       url "https://github.com/j4y-w4lk3r/scrollback/releases/download/v#{version}/scrollback_#{version}_Linux_x86_64.tar.gz"
     end
   end
